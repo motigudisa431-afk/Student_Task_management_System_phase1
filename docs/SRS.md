@@ -19,36 +19,33 @@ stakeholders and target users
  **Students:   University and college students managing daily coursework, assignment deadlines, exam preparation, and personal daily tasks. They need fast task entry, priority tagging, and deadline reminders.
 
 ### Secondary / Potential Users (Future Expansion)
- **Teachers & Instructors:** Educators organizing lecture preparation, grading schedules, and academic deadlines.
-**General Individuals & Organizations:** Any individual or team member seeking a lightweight tool to organize and prioritize daily responsibilities.
+  **Teachers & Instructors:** Educators organizing lecture preparation, grading schedules, and  academic deadlines.
+ **General Individuals & Organizations:** Any individual or team member seeking a lightweight tool to organize and prioritize daily responsibilities.
 
 Requirement:
 
 
 Functional requirement:
  FR-1: User Account & Authentication *
-      -- FR-1.1 (Registration): The system shall allow new students to create an account by providing their full name, institutional or personal email address, and a password. 
--- FR-1.2 (Login):** The system shall authenticate registered users via email and password before 
-                     granting access to their personal task workspace. 
-                  -- **FR-1.3 (Logout):** The system shall allow authenticated users to securely log out and      terminate their active session. *
-                **FR-1.4 (Profile Management):** The system shall allow students to view and update their basic   profile information (name, department/year, or password). 
+    -- FR-1.1 (Registration): The system shall allow new students to create an account by providing their full name, institutional or personal email address, and a password. 
+    -- FR-1.2 (Login):** The system shall authenticate registered users via email and password before granting access to their personal task workspace. 
+     -- **FR-1.3 (Logout):** The system shall allow authenticated users to securely log out and      terminate their active session. *
+     -- **FR-1.4 (Profile Management):** The system shall allow students to view and update their basic profile information (name, department/year, or password). 
 
 ### FR-2: Task Creation & Management (CRUD):
-             **FR-2.1 (Create Task):** The system shall allow students to create a new task with a required title, optional description, associated course/subject name, due date/time, and priority level (`High`, `Medium`, `Low`). *        **FR-2.2 (View Tasks):** The system shall display all tasks belonging to the logged-in student in an organized dashboard view. *
-        **FR-2.3 (Edit Task):** The system shall allow students to modify any details of an existing task (title, description, course, due date, or priority). *
- **FR-2.4 (Update Task Status):** The system shall allow students to update the progress state of a task between `Pending`, `In Progress`, and `Completed`. *
-       **FR-2.5 (Delete Task):** The system shall allow students to delete tasks they no longer need, displaying a confirmation prompt before permanent removal.
+       **FR-2.1 (Create Task):** The system shall allow students to create a new task with a required title, optional description, associated course/subject name, due date/time, and priority level (`High`, `Medium`, `Low`). *       
+      **FR-2.2 (View Tasks):** The system shall display all tasks belonging to the logged-in student in an organized dashboard view. *
+      **FR-2.3 (Edit Task):** The system shall allow students to modify any details of an existing task (title, description, course, due date, or priority). *
+     **FR-2.4 (Update Task Status):** The system shall allow students to update the progress state of a task between `Pending`, `In Progress`, and `Completed`. *
+     **FR-2.5 (Delete Task):** The system shall allow students to delete tasks they no longer need, displaying a confirmation prompt before permanent removal.
 
  ### FR-3: Organization, Filtering & Search :
-       **FR-3.1 (Filter Tasks):** The system shall allow students to filter their task list by completion status, priority level, course/subject, or due date. * 
+       **FR-3.1 (Filter Tasks):** The system shall allow students to filter their task list by  completion status, priority level, course/subject, or due date. * 
       **FR-3.2 (Sort Tasks):** The system shall allow students to sort tasks chronologically by upcoming deadline or by priority level. * 
       **FR-3.3 (Search Tasks):** The system shall provide a search bar allowing students to find specific tasks by typing keywords from the task title or course name.
  ### FR-4: Deadline Tracking & Progress Overview *
           **FR-4.1 (Overdue Highlighting):** The system shall automatically identify and visually highlight tasks whose due date and time have passed without being marked `Completed`. *
           **FR-4.2 (Progress Summary):** The system shall display a summary overview showing the count or percentage of total, pending, and completed tasks. 
-
-
-
 
 
 
